@@ -7,9 +7,9 @@ Bootloader binary size 0x6680 bytes. 0x980 bytes (8%) free.
 [3/5] No install step for 'bootloader'
 [4/5] Completed 'bootloader'
 [4/5] cd /Users/guilhermemendina/esp/esp-idf/components/esptool_py && /opt/homebrew/bin/cmake -D IDF_PATH=/Users/guilhermemendina/esp/esp-idf -D "SERIAL_TOOL=/Users/guilhermemendina/.espressif/python_env/idf5.5_py3.12_env/bin/python;;/Users/guilhermemendina/esp/esp-idf/components/esptool_py/esptool/esptool.py;--chip;esp32" -D "SERIAL_TOOL_ARGS=--before=default_reset;--after=hard_reset;write_flash;@flash_args" -D WORKING_DIRECTORY=/Users/guilhermemendina/mqtt/build -P /Users/guilhermemendina/esp/esp-idf/components/esptool_py/run_serial_tool.cmake
-esptool.py --chip esp32 -p /dev/tty.usbserial-2340 -b 115200 --before=default_reset --after=hard_reset write_flash --flash_mode dio --flash_freq 40m --flash_size 2MB 0x1000 bootloader/bootloader.bin 0x10000 mqtt.bin 0x8000 partition_table/partition-table.bin
+esptool.py --chip esp32 -p /dev/tty.usbserial-2330 -b 115200 --before=default_reset --after=hard_reset write_flash --flash_mode dio --flash_freq 40m --flash_size 2MB 0x1000 bootloader/bootloader.bin 0x10000 mqtt.bin 0x8000 partition_table/partition-table.bin
 esptool.py v4.10.dev2
-Serial port /dev/tty.usbserial-2340
+Serial port /dev/tty.usbserial-2330
 Connecting......................................
 
 A fatal error occurred: Failed to connect to ESP32: No serial data received.

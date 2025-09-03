@@ -71,7 +71,8 @@ static void get_mac_address(void) {
     uint8_t mac[6];
     esp_read_mac(mac, ESP_MAC_WIFI_STA);
     sprintf(mac_str, "%02X:%02X:%02X:%02X:%02X:%02X", 
-            mac[0], mac[1], mac[2], mac[3], mac[4], mac[5]); 
+            mac[0], mac[1], mac[2], mac[3], mac[4], mac[5]); // Corrigido: mac[2] estava duplicado
+}
 
 /* Event handler para WiFi */
 static void wifi_event_handler(void* arg, esp_event_base_t event_base,
