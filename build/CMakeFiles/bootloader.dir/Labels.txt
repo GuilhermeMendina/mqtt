@@ -1,0 +1,13 @@
+# Target labels
+ bootloader
+# Source files and their labels
+/Users/guilhermemendina/mqtt/build/CMakeFiles/bootloader
+/Users/guilhermemendina/mqtt/build/CMakeFiles/bootloader.rule
+/Users/guilhermemendina/mqtt/build/CMakeFiles/bootloader-complete.rule
+/Users/guilhermemendina/mqtt/build/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule
+/Users/guilhermemendina/mqtt/build/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule
+/Users/guilhermemendina/mqtt/build/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule
+/Users/guilhermemendina/mqtt/build/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule
+/Users/guilhermemendina/mqtt/build/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule
+/Users/guilhermemendina/mqtt/build/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule
+/Users/guilhermemendina/mqtt/build/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule

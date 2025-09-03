@@ -1,0 +1,2 @@
+source /Users/guilhermemendina/mqtt/build/bootloader/gdbinit/symbols
+source /Users/guilhermemendina/mqtt/build/bootloader/gdbinit/connect

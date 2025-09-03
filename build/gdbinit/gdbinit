@@ -1,0 +1,2 @@
+source /Users/guilhermemendina/mqtt/build/gdbinit/symbols
+source /Users/guilhermemendina/mqtt/build/gdbinit/connect

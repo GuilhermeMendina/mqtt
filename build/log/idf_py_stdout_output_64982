@@ -1,0 +1,53 @@
+Command: cmake -G Ninja -DPYTHON_DEPS_CHECKED=1 -DPYTHON=/Users/guilhermemendina/.espressif/python_env/idf5.5_py3.12_env/bin/python -DESP_PLATFORM=1 -DCCACHE_ENABLE=0 /Users/guilhermemendina/mqtt
+-- IDF_TARGET not set, using default target: esp32
+-- Found Git: /usr/bin/git (found version "2.39.5 (Apple Git-154)")
+-- Minimal build - ON
+-- The C compiler identification is GNU 14.2.0
+-- The CXX compiler identification is GNU 14.2.0
+-- The ASM compiler identification is GNU
+-- Found assembler: /Users/guilhermemendina/.espressif/tools/xtensa-esp-elf/esp-14.2.0_20241119/xtensa-esp-elf/bin/xtensa-esp32-elf-gcc
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /Users/guilhermemendina/.espressif/tools/xtensa-esp-elf/esp-14.2.0_20241119/xtensa-esp-elf/bin/xtensa-esp32-elf-gcc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /Users/guilhermemendina/.espressif/tools/xtensa-esp-elf/esp-14.2.0_20241119/xtensa-esp-elf/bin/xtensa-esp32-elf-g++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- git rev-parse returned 'fatal: not a git repository (or any of the parent directories): .git'
+-- Could not use 'git describe' to determine PROJECT_VER.
+-- Building ESP-IDF components for target esp32
+NOTICE: Dependencies lock doesn't exist, solving dependencies.
+NOTICE: Using component placed at /Users/guilhermemendina/esp/esp-idf/examples/common_components/protocol_examples_common for dependency "protocol_examples_common", specified in /Users/guilhermemendina/mqtt/main/idf_component.yml
+.NOTICE: Updating lock file at /Users/guilhermemendina/mqtt/dependencies.lock
+NOTICE: Processing 2 dependencies:
+NOTICE: [1/2] protocol_examples_common (*) (/Users/guilhermemendina/esp/esp-idf/examples/common_components/protocol_examples_common)
+NOTICE: [2/2] idf (5.5.0)
+-- Project sdkconfig file /Users/guilhermemendina/mqtt/sdkconfig
+Loading defaults file /Users/guilhermemendina/mqtt/sdkconfig.defaults...
+-- Compiler supported targets: xtensa-esp-elf
+-- Found Python3: /Users/guilhermemendina/.espressif/python_env/idf5.5_py3.12_env/bin/python (found version "3.12.3") found components: Interpreter
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE
+-- Performing Test C_COMPILER_SUPPORTS_WFORMAT_SIGNEDNESS
+-- Performing Test C_COMPILER_SUPPORTS_WFORMAT_SIGNEDNESS - Success
+-- USING O3
+-- App "mqtt" version: 1
+-- Adding linker script /Users/guilhermemendina/mqtt/build/esp-idf/esp_system/ld/memory.ld
+-- Adding linker script /Users/guilhermemendina/mqtt/build/esp-idf/esp_system/ld/sections.ld.in
+-- Adding linker script /Users/guilhermemendina/esp/esp-idf/components/esp_rom/esp32/ld/esp32.rom.ld
+-- Adding linker script /Users/guilhermemendina/esp/esp-idf/components/esp_rom/esp32/ld/esp32.rom.api.ld
+-- Adding linker script /Users/guilhermemendina/esp/esp-idf/components/esp_rom/esp32/ld/esp32.rom.libgcc.ld
+-- Adding linker script /Users/guilhermemendina/esp/esp-idf/components/esp_rom/esp32/ld/esp32.rom.newlib-data.ld
+-- Adding linker script /Users/guilhermemendina/esp/esp-idf/components/esp_rom/esp32/ld/esp32.rom.syscalls.ld
+-- Adding linker script /Users/guilhermemendina/esp/esp-idf/components/esp_rom/esp32/ld/esp32.rom.libc-funcs.ld
+-- Adding linker script /Users/guilhermemendina/esp/esp-idf/components/esp_rom/esp32/ld/esp32.rom.newlib-reent-funcs.ld
+-- Adding linker script /Users/guilhermemendina/esp/esp-idf/components/soc/esp32/ld/esp32.peripherals.ld
+-- Components: app_update bootloader bootloader_support console cxx driver efuse esp-tls esp_app_format esp_bootloader_format esp_coex esp_common esp_driver_ana_cmpr esp_driver_bitscrambler esp_driver_dac esp_driver_gpio esp_driver_gptimer esp_driver_i2c esp_driver_i2s esp_driver_ledc esp_driver_mcpwm esp_driver_parlio esp_driver_pcnt esp_driver_rmt esp_driver_sdio esp_driver_sdm esp_driver_sdmmc esp_driver_sdspi esp_driver_spi esp_driver_tsens esp_driver_twai esp_driver_uart esp_driver_usb_serial_jtag esp_eth esp_event esp_hw_support esp_mm esp_netif esp_netif_stack esp_partition esp_phy esp_pm esp_ringbuf esp_rom esp_security esp_system esp_timer esp_vfs_console esp_wifi esptool_py freertos hal heap http_parser ieee802154 log lwip main mbedtls mqtt newlib nvs_flash openthread partition_table protocol_examples_common pthread sdmmc soc spi_flash tcp_transport vfs wpa_supplicant xtensa
+-- Component paths: /Users/guilhermemendina/esp/esp-idf/components/app_update /Users/guilhermemendina/esp/esp-idf/components/bootloader /Users/guilhermemendina/esp/esp-idf/components/bootloader_support /Users/guilhermemendina/esp/esp-idf/components/console /Users/guilhermemendina/esp/esp-idf/components/cxx /Users/guilhermemendina/esp/esp-idf/components/driver /Users/guilhermemendina/esp/esp-idf/components/efuse /Users/guilhermemendina/esp/esp-idf/components/esp-tls /Users/guilhermemendina/esp/esp-idf/components/esp_app_format /Users/guilhermemendina/esp/esp-idf/components/esp_bootloader_format /Users/guilhermemendina/esp/esp-idf/components/esp_coex /Users/guilhermemendina/esp/esp-idf/components/esp_common /Users/guilhermemendina/esp/esp-idf/components/esp_driver_ana_cmpr /Users/guilhermemendina/esp/esp-idf/components/esp_driver_bitscrambler /Users/guilhermemendina/esp/esp-idf/components/esp_driver_dac /Users/guilhermemendina/esp/esp-idf/components/esp_driver_gpio /Users/guilhermemendina/esp/esp-idf/components/esp_driver_gptimer /Users/guilhermemendina/esp/esp-idf/components/esp_driver_i2c /Users/guilhermemendina/esp/esp-idf/components/esp_driver_i2s /Users/guilhermemendina/esp/esp-idf/components/esp_driver_ledc /Users/guilhermemendina/esp/esp-idf/components/esp_driver_mcpwm /Users/guilhermemendina/esp/esp-idf/components/esp_driver_parlio /Users/guilhermemendina/esp/esp-idf/components/esp_driver_pcnt /Users/guilhermemendina/esp/esp-idf/components/esp_driver_rmt /Users/guilhermemendina/esp/esp-idf/components/esp_driver_sdio /Users/guilhermemendina/esp/esp-idf/components/esp_driver_sdm /Users/guilhermemendina/esp/esp-idf/components/esp_driver_sdmmc /Users/guilhermemendina/esp/esp-idf/components/esp_driver_sdspi /Users/guilhermemendina/esp/esp-idf/components/esp_driver_spi /Users/guilhermemendina/esp/esp-idf/components/esp_driver_tsens /Users/guilhermemendina/esp/esp-idf/components/esp_driver_twai /Users/guilhermemendina/esp/esp-idf/components/esp_driver_uart /Users/guilhermemendina/esp/esp-idf/components/esp_driver_usb_serial_jtag /Users/guilhermemendina/esp/esp-idf/components/esp_eth /Users/guilhermemendina/esp/esp-idf/components/esp_event /Users/guilhermemendina/esp/esp-idf/components/esp_hw_support /Users/guilhermemendina/esp/esp-idf/components/esp_mm /Users/guilhermemendina/esp/esp-idf/components/esp_netif /Users/guilhermemendina/esp/esp-idf/components/esp_netif_stack /Users/guilhermemendina/esp/esp-idf/components/esp_partition /Users/guilhermemendina/esp/esp-idf/components/esp_phy /Users/guilhermemendina/esp/esp-idf/components/esp_pm /Users/guilhermemendina/esp/esp-idf/components/esp_ringbuf /Users/guilhermemendina/esp/esp-idf/components/esp_rom /Users/guilhermemendina/esp/esp-idf/components/esp_security /Users/guilhermemendina/esp/esp-idf/components/esp_system /Users/guilhermemendina/esp/esp-idf/components/esp_timer /Users/guilhermemendina/esp/esp-idf/components/esp_vfs_console /Users/guilhermemendina/esp/esp-idf/components/esp_wifi /Users/guilhermemendina/esp/esp-idf/components/esptool_py /Users/guilhermemendina/esp/esp-idf/components/freertos /Users/guilhermemendina/esp/esp-idf/components/hal /Users/guilhermemendina/esp/esp-idf/components/heap /Users/guilhermemendina/esp/esp-idf/components/http_parser /Users/guilhermemendina/esp/esp-idf/components/ieee802154 /Users/guilhermemendina/esp/esp-idf/components/log /Users/guilhermemendina/esp/esp-idf/components/lwip /Users/guilhermemendina/mqtt/main /Users/guilhermemendina/esp/esp-idf/components/mbedtls /Users/guilhermemendina/esp/esp-idf/components/mqtt /Users/guilhermemendina/esp/esp-idf/components/newlib /Users/guilhermemendina/esp/esp-idf/components/nvs_flash /Users/guilhermemendina/esp/esp-idf/components/openthread /Users/guilhermemendina/esp/esp-idf/components/partition_table /Users/guilhermemendina/esp/esp-idf/examples/common_components/protocol_examples_common /Users/guilhermemendina/esp/esp-idf/components/pthread /Users/guilhermemendina/esp/esp-idf/components/sdmmc /Users/guilhermemendina/esp/esp-idf/components/soc /Users/guilhermemendina/esp/esp-idf/components/spi_flash /Users/guilhermemendina/esp/esp-idf/components/tcp_transport /Users/guilhermemendina/esp/esp-idf/components/vfs /Users/guilhermemendina/esp/esp-idf/components/wpa_supplicant /Users/guilhermemendina/esp/esp-idf/components/xtensa
+-- Configuring done (3.6s)
+-- Generating done (0.3s)
+-- Build files have been written to: /Users/guilhermemendina/mqtt/build
